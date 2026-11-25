@@ -46,13 +46,20 @@ func main() {
 	// fmt.Println("Ожидаемое значение: 10000")
 	// mutex_main()
 
-	var iterNumber int
-	iterNumber = 10000
-	start := time.Now()
-	// calculate_counter_wrong(iterNumber)
-	calculate_counter_mutex(iterNumber)
-	// calculate_counter_atomicy(iterNumber)
-	elapsed := time.Since(start)
-	fmt.Println(elapsed)
+	// var iterNumber int
+	// iterNumber = 10000
+	// start := time.Now()
+	// // calculate_counter_wrong(iterNumber)
+	// calculate_counter_mutex(iterNumber)
+	// // calculate_counter_atomicy(iterNumber)
+	// elapsed := time.Since(start)
+	// fmt.Println(elapsed)
+
+	// channels_main()
+
+	// fanInmMain()
+	// select_main()
+	context_main()
+	// context_main_task()
 
 }
