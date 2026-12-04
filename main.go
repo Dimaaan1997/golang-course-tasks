@@ -59,7 +59,8 @@ func main() {
 
 	// fanInmMain()
 	// select_main()
-	context_main()
+	// context_main()
 	// context_main_task()
+	mini_aggragator_main()
 
 }
